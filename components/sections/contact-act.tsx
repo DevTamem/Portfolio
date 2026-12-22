@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image'
-import { ArrowUpRight, Github, Instagram, Linkedin } from 'lucide-react'
+import { ArrowUp, ArrowUpRight, Github, Instagram, Linkedin } from 'lucide-react'
 import { motion } from 'motion/react'
 import { SquashButton } from '@/components/ui/squash-button'
 import { PopCopyButton } from '@/components/ui/pop-copy-button'
@@ -15,6 +15,16 @@ const SOCIAL_ITEMS = [
 ]
 
 export function ContactAct() {
+  const handleBackToTop = () => {
+    const prefersReducedMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)',
+    ).matches
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? 'auto' : 'smooth',
+    })
+  }
+
   return (
     <footer
       id="contact"
@@ -126,8 +136,18 @@ export function ContactAct() {
       </motion.div>
 
       {/* Footer Credit Bar */}
-      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-3 border-t border-zinc-800/80 px-6 py-6 text-xs text-zinc-500 sm:flex-row md:px-10">
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-4 border-t border-zinc-800/80 px-6 py-6 text-xs text-zinc-500 sm:flex-row md:px-10">
         <span>© {new Date().getFullYear()} Tamem Al Tamsha</span>
+
+        <button
+          type="button"
+          onClick={handleBackToTop}
+          className="group inline-flex cursor-pointer items-center gap-1.5 bg-transparent p-0 font-medium uppercase tracking-[0.18em] text-zinc-400 transition-colors hover:text-zinc-50 focus-visible:outline-none focus-visible:text-zinc-50"
+        >
+          <ArrowUp className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5" />
+          <span>Back to top</span>
+        </button>
+
         <a
           href="https://squash-ui.vercel.app"
           target="_blank"
