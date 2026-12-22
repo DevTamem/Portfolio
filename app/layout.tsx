@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter, Sora } from 'next/font/google'
 import './globals.css'
 import { ThemeProvider } from '@/components/providers/ThemeProvider'
+import { SmoothScrollProvider } from '@/components/providers/smooth-scroll'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -40,9 +41,11 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-screen">
+      <body className="min-h-screen bg-zinc-950 text-zinc-50 antialiased">
         <ThemeProvider>
-          {children}
+          <SmoothScrollProvider>
+            <main className="overflow-x-clip">{children}</main>
+          </SmoothScrollProvider>
         </ThemeProvider>
       </body>
     </html>

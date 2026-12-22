@@ -1,23 +1,17 @@
-import { Header } from '@/components/layout/Header'
-import { Footer } from '@/components/layout/Footer'
-import { Hero } from '@/components/sections/Hero'
-import { About } from '@/components/sections/About'
-import { Skills } from '@/components/sections/Skills'
-import { Projects } from '@/components/sections/Projects'
-import { Contact } from '@/components/sections/Contact'
+import { HeroAct } from '@/components/sections/hero-act'
+import { AboutAct } from '@/components/sections/about-act'
+import { ProjectsAct } from '@/components/sections/projects-act'
+import { SquashRevealAct } from '@/components/sections/squash-reveal-act'
+import { ContactAct } from '@/components/sections/contact-act'
 
 export default function Home() {
   return (
-    <>
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <div className="bg-zinc-950 text-zinc-50">
+      <HeroAct />
+      <AboutAct />
+      <ProjectsAct />
+      <SquashRevealAct />
+      <ContactAct />
+    </div>
   )
 }

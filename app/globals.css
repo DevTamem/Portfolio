@@ -19,6 +19,10 @@
     --scrollbar-track: #FAF5EF;
     --scrollbar-thumb: #D4BC95;
     --scrollbar-thumb-hover: #C4A77D;
+
+    /* Tailwind v4 color variable fallbacks used by Squash UI components */
+    --color-zinc-950: #09090b;
+    --color-white: #ffffff;
   }
 
   .dark {
@@ -93,22 +97,16 @@
   }
 }
 
-/* Custom scrollbar for a warmer feel */
-::-webkit-scrollbar {
-  width: 10px;
+/* Hide default browser scrollbar across engines while keeping scrolling enabled */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--scrollbar-track);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--scrollbar-thumb);
-  border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--scrollbar-thumb-hover);
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 /* Selection color */
