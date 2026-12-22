@@ -2,7 +2,7 @@
 
 A monochrome, scroll-driven motion-graphics portfolio built with **Next.js 16**, **TypeScript**, **Motion**, **Lenis**, and **[Squash UI](https://squash-ui.vercel.app)** — structured as a continuous 5-act showreel culminating in a fourth-wall reveal of my open-source motion primitives library.
 
-**Live Site:** [portfolio-v2-lac.vercel.app](https://portfolio-v2-lac.vercel.app/) · **Motion Library:** [squash-ui.vercel.app](https://squash-ui.vercel.app)
+**Live Site:** [devtamem.vercel.app](https://devtamem.vercel.app) · **Motion Library:** [squash-ui.vercel.app](https://squash-ui.vercel.app)
 
 ---
 
