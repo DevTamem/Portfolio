@@ -9,6 +9,8 @@ import { DropBadge } from '@/components/ui/drop-badge'
 import { useViewportFlags } from '@/components/motion/scroll-stage'
 import { PORTFOLIO_PROJECTS, type PortfolioProject } from '@/data/projects'
 
+const TOTAL_PROJECTS = String(PORTFOLIO_PROJECTS.length).padStart(2, '0')
+
 function PortalOverlay({ progress }: { progress: MotionValue<number> }) {
   const opacity = useTransform(progress, [0.42, 0.68, 0.92, 1], [0, 1, 1, 0.9])
   const y = useTransform(progress, [0.42, 0.68], [24, 0])
@@ -20,7 +22,7 @@ function PortalOverlay({ progress }: { progress: MotionValue<number> }) {
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between border-b border-zinc-800/80 pb-4 text-[11px] font-medium uppercase tracking-[0.22em] text-zinc-400">
         <span>03 / THE REEL</span>
-        <span>SELECTED WORK (03)</span>
+        <span>SELECTED WORK ({TOTAL_PROJECTS})</span>
       </div>
 
       <div className="mx-auto my-auto flex max-w-4xl flex-col items-center text-center">
@@ -31,8 +33,8 @@ function PortalOverlay({ progress }: { progress: MotionValue<number> }) {
           SELECTED WORK.
         </h2>
         <p className="mt-5 max-w-xl text-sm leading-relaxed text-zinc-400 md:text-base">
-          Scroll through three builds spanning 3D agent workspaces, backend
-          infrastructure, and tactile web tools.
+          Scroll through five builds spanning 3D agent workspaces, backend
+          infrastructure, motion experiments, and tactile web tools.
         </p>
       </div>
 
@@ -84,7 +86,9 @@ function ProjectVisual({ project }: { project: PortfolioProject }) {
       </div>
 
       <div className="flex items-center justify-between text-[11px] font-medium uppercase tracking-[0.2em] text-zinc-500">
-        <span>FRAME {project.index} / 03</span>
+        <span>
+          FRAME {project.index} / {TOTAL_PROJECTS}
+        </span>
         <span>{project.image ? 'HOVER FOR COLOR' : 'SYSTEM BLUEPRINT'}</span>
       </div>
     </div>
@@ -205,8 +209,8 @@ export function ProjectsAct() {
                 SELECTED WORK.
               </h2>
               <p className="max-w-sm text-sm leading-relaxed text-zinc-400">
-                Three builds spanning 3D agent workspaces, backend
-                infrastructure, and tactile web tools.
+                Five builds spanning 3D agent workspaces, backend
+                infrastructure, motion experiments, and tactile web tools.
               </p>
             </div>
           </motion.div>

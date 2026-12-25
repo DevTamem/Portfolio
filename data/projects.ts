@@ -1,6 +1,8 @@
 import type { StaticImageData } from 'next/image'
 import creatureAgentImg from '@/public/images/creature-agent.jpg'
 import pomodoroImg from '@/public/images/PomodoroSS.png'
+import bezierImg from '@/public/images/BezierSS.png'
+import lineImg from '@/public/images/LineSS.png'
 
 export interface PortfolioProject {
   id: string
@@ -56,6 +58,36 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     links: {
       github: 'https://github.com/DevTamem/PomodoroTimer',
       live: 'https://devtamem.github.io/PomodoroTimer/',
+    },
+  },
+  {
+    id: 'bezier',
+    index: '04',
+    title: 'Bezier',
+    pitch: 'An infinite-looping scroll experiment sculpted by unseen vector cursors.',
+    description:
+      "A minimalist, infinite-looping scroll experience where anonymous vector cursors sculpt custom typography, bend optical Bézier waves, and forge the site's emblem.",
+    status: 'Live',
+    stack: ['Next.js', 'TypeScript', 'Tailwind', 'Motion', 'Lenis', 'SVG'],
+    image: bezierImg,
+    links: {
+      github: 'https://github.com/DevTamem/bezier',
+      live: 'https://bezier-line.vercel.app',
+    },
+  },
+  {
+    id: 'line',
+    index: '05',
+    title: 'Line',
+    pitch: 'A scroll-driven monochrome study in kinetic typography and visual morphing.',
+    description:
+      'A continuous scroll-driven visual experience built around kinetic typography, a cursor-tracking line-to-eye morph, and monochrome editorial photography.',
+    status: 'Live',
+    stack: ['Next.js', 'TypeScript', 'Tailwind', 'Motion', 'Lenis'],
+    image: lineImg,
+    links: {
+      github: 'https://github.com/DevTamem/Line',
+      live: 'https://liine.vercel.app',
     },
   },
 ]
