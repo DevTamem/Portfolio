@@ -33,8 +33,9 @@ function PortalOverlay({ progress }: { progress: MotionValue<number> }) {
           SELECTED WORK.
         </h2>
         <p className="mt-5 max-w-xl text-sm leading-relaxed text-zinc-400 md:text-base">
-          Scroll through five builds spanning 3D agent workspaces, backend
-          infrastructure, motion experiments, and tactile web tools.
+          Scroll through six builds spanning 3D agent workspaces, desktop voice
+          tooling, backend infrastructure, motion experiments, and tactile web
+          tools.
         </p>
       </div>
 
@@ -209,8 +210,9 @@ export function ProjectsAct() {
                 SELECTED WORK.
               </h2>
               <p className="max-w-sm text-sm leading-relaxed text-zinc-400">
-                Five builds spanning 3D agent workspaces, backend
-                infrastructure, motion experiments, and tactile web tools.
+                Six builds spanning 3D agent workspaces, desktop voice tooling,
+                backend infrastructure, motion experiments, and tactile web
+                tools.
               </p>
             </div>
           </motion.div>

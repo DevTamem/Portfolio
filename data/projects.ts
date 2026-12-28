@@ -90,4 +90,17 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       live: 'https://liine.vercel.app',
     },
   },
+  {
+    id: 'beck',
+    index: '06',
+    title: 'Beck',
+    pitch: 'A lightweight desktop voice-assistant pill routing spoken commands to local CLI agents.',
+    description:
+      'Local-first desktop voice overlay built with Rust and Tauri. Pairs custom wake-word detection with Whisper transcription and local Kokoro ONNX text-to-speech to route spoken commands directly into local CLI agents.',
+    status: 'Desktop',
+    stack: ['Rust', 'Tauri', 'React', 'TypeScript', 'Whisper', 'Kokoro ONNX'],
+    links: {
+      github: 'https://github.com/DevTamem/beck',
+    },
+  },
 ]
