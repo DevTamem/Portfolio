@@ -22,7 +22,7 @@ const CHROMA_IMAGES: ChromaWallImage[] = [
   { src: '/images/PomodoroSS.png?v=2', alt: 'PomodoroTimer view', aspectRatio: 'landscape' },
 ]
 
-const INSTALL_COMMAND = 'npx shadcn@latest add DevTamem/squash-ui/squash-button'
+const INSTALL_COMMAND = 'npx shadcn@latest add @squash/squash-button'
 const MORPH_BEATS = ['Like the motion?', 'I built it.']
 
 function RevealContent({ isInView }: { isInView: boolean }) {
